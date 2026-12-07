@@ -1,3 +1,9 @@
+#cd workbooks\chapter14 python -m uvicorn chapter14:app --reload --port 8000
+#Press CTRL+C to quit
+
+
+
+
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 app = FastAPI(title="JomCode Chapter 14")
